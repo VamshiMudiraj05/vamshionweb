@@ -2,6 +2,7 @@ import React from "react";
 import {
   SiReact,
   SiSpringboot,
+  SiFastapi,
   SiJavascript,
   SiTypescript,
   SiPython,
@@ -23,10 +24,11 @@ import { FaJava } from "react-icons/fa";
 const skillIcons = [
   { name: "React", icon: SiReact, color: "#61DAFB" },
   { name: "Java", icon: FaJava, color: "#EA2D2E" },
+  { name: "Python", icon: SiPython, color: "#3776AB" },
   { name: "Spring Boot", icon: SiSpringboot, color: "#6DB33F" },
+  { name: "FastAPI", icon: SiFastapi, color: "#009688" },
   { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
   { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
-  { name: "Python", icon: SiPython, color: "#3776AB" },
   { name: "Next.js", icon: SiNextdotjs, color: "#000000" },
   { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
   { name: "Node.js", icon: SiNodedotjs, color: "#339933" },

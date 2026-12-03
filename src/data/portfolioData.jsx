@@ -37,7 +37,7 @@ export const heroBio = [
         <strong className="font-semibold text-gray-900 dark:text-white">
           scalable, reliable, and delightful to use
         </strong>
-        . From architecting robust RESTful backends in Java Spring Boot to crafting interactive, fluid interfaces in React and Tailwind CSS, I ensure that{" "}
+        . From architecting robust RESTful backends in Java and Python to crafting interactive, fluid interfaces in React and Tailwind CSS, I ensure that{" "}
         <strong className="font-semibold text-gray-900 dark:text-white">
           clean code meets thoughtful product engineering
         </strong>
@@ -74,11 +74,11 @@ export const heroBio = [
 export const techSkills = [
   { name: "React", category: "Frontend", color: "#61DAFB", level: "Expert" },
   { name: "Java", category: "Backend", color: "#EA2D2E", level: "Advanced" },
+  { name: "Python", category: "Backend / Data Science", color: "#3776AB", level: "Advanced" },
   { name: "Spring Boot", category: "Backend", color: "#6DB33F", level: "Advanced" },
   { name: "FastAPI", category: "Backend", color: "#009688", level: "Advanced" },
   { name: "JavaScript", category: "Language", color: "#F7DF1E", level: "Expert" },
   { name: "TypeScript", category: "Language", color: "#3178C6", level: "Advanced" },
-  { name: "Python", category: "Data Science", color: "#3776AB", level: "Advanced" },
   { name: "Tailwind CSS", category: "Frontend", color: "#06B6D4", level: "Expert" },
   { name: "Node.js", category: "Backend", color: "#339933", level: "Advanced" },
   { name: "Express", category: "Backend", color: "#68A063", level: "Advanced" },
@@ -101,17 +101,17 @@ export const experienceData = [
     company: "Isthara Parks Private Limited",
     location: "Hyderabad, India",
     role: "Trainee Software Engineer Intern",
-    period: "Recent / May - Oct",
+    period: "May 2026 — Oct 2026",
     description:
-      "Contributed to enterprise hospitality and co-living SaaS platforms. Developed scalable REST APIs, optimized SQL queries, built intuitive user interfaces, and participated in Agile sprints.",
+      "Contributed to enterprise hospitality and co-living web applications across backend services and frontend interfaces. Worked with both Java and Python ecosystems to build scalable REST APIs, integrate databases, and deliver end-to-end product features.",
     responsibilities: [
-      "Engineered backend microservices using Java and Spring Boot framework.",
+      "Engineered backend services and RESTful APIs across Java (Spring Boot) and Python (FastAPI) workflows.",
       "Built responsive, accessible user interfaces using React and modern CSS.",
-      "Optimized MySQL database queries and schemas for higher performance.",
-      "Integrated secure authentication, payment gateway, and third-party APIs.",
-      "Collaborated actively in daily standups, code reviews, and sprint planning.",
+      "Optimized SQL and NoSQL database queries, schemas, and backend data integration.",
+      "Integrated secure authentication, payment flows, and third-party APIs while troubleshooting system issues.",
+      "Collaborated using Git in daily standups, code reviews, and Agile sprint delivery.",
     ],
-    tools: ["Java", "Spring Boot", "React", "MySQL", "REST APIs", "Git", "Agile/Jira"],
+    tools: ["Java", "Python", "React", "Spring Boot", "FastAPI", "REST APIs", "MySQL", "Git"],
   },
   {
     id: 2,
