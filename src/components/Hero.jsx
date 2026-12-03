@@ -59,13 +59,20 @@ export default function Hero({ onViewChange }) {
           transition={{ duration: 0.6 }}
           className="w-full rounded-[28px] sm:rounded-[36px] border border-dashed border-black/15 dark:border-white/15 p-3 sm:p-5 md:p-6 bg-white/40 dark:bg-[#111113]/40 backdrop-blur-xs transition-colors duration-200"
         >
-          {/* Scenic Cover Banner */}
+          {/* Scenic Cover Banner Video */}
           <div className="relative w-full h-48 sm:h-64 md:h-80 rounded-2xl sm:rounded-3xl overflow-hidden shadow-xs">
-            <img
-              src="/hero-banner.jpg"
-              alt="Scenic winter twilight banner"
-              className="w-full h-full object-cover object-center select-none"
-            />
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="auto"
+              poster="/hero-banner.jpg"
+              aria-label="Scenic winter twilight banner"
+              className="w-full h-full object-cover object-center select-none pointer-events-none"
+            >
+              <source src="/hero-banner.mp4" type="video/mp4" />
+            </video>
             {/* Subtle Gradient Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent pointer-events-none" />
           </div>
